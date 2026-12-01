@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "eu.energypriceforecast/electricity-price-forecast",
+  "title": "Energy Price Forecast EU",
+  "description": "Electricity price and grid CO2 forecasts for 37 European bidding zones, free for private use.",
+  "websiteUrl": "https://energypriceforecast.eu/en/mcp-server/",
+  "repository": {
+    "url": "https://github.com/BackupBaTTerY/energypriceforecast-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://energypriceforecast.eu/icons/Icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "0.2.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.energypriceforecast.eu/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <Private Pro key>' extends the price forecast from 48 to 120 hours.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
