@@ -100,9 +100,14 @@ NO1–NO5, SE1–SE4 and the Italian zones ITN, IT_CNOR, IT_CSUD, IT_SUD, IT_CAL
 
 - Free use is private and non-commercial, also through an AI assistant. The assistant may repeat the
   values with the source "Energy Price Forecast EU (energypriceforecast.eu)".
+- Published day-ahead prices come from licensed sources such as "Bundesnetzagentur | SMARD.de (CC BY 4.0)",
+  OMIE or Energinet. Every price answer names them in `data_sources.published_prices`, and the server
+  instructions ask the assistant to cite them.
 - Building the server into your own products or assistants for others needs a separate agreement:
   [API for business](https://energypriceforecast.eu/en/api-for-business/).
-- Without a key, requests are limited per minute; a key counts against its 500 calls per day.
+- Without a key, requests are limited per minute and address. ChatGPT calls connectors for all of its
+  users from the address ranges OpenAI publishes ([chatgpt-connectors.json](https://openai.com/chatgpt-connectors.json)),
+  so those ranges get a higher limit. A key counts against its 500 calls per day.
 - Full terms (German): [API-Nutzungsbedingungen](https://energypriceforecast.eu/de/api-nutzungsbedingungen/).
   Data sources and their licences: [energypriceforecast.eu/data-sources/en](https://energypriceforecast.eu/data-sources/en/).
 
@@ -117,8 +122,14 @@ the [ioBroker adapter](https://github.com/BackupBaTTerY/ioBroker.energypricefore
 - Protocol versions: 2025-11-25, 2025-06-18, 2025-03-26.
 - Tool results carry `structuredContent` plus a text copy.
 
-## Feedback
+## Support
 
-Issues and ideas are welcome in this repository's [issue tracker](../../issues).
+Questions, wrong values or a tool that does not answer: open an issue in this repository's
+[issue tracker](../../issues) or write to contact@energypriceforecast.eu. Please include the zone, the
+time of the question and, if possible, what the assistant answered.
+
+The server receives only the tool arguments (zone, hours, window length), never the chat itself. Its
+log keeps the time, the method and the tool name per request; the caller's address is held in memory
+for one minute for the request limit. Details: [privacy policy](https://energypriceforecast.eu/legal/en/#privacy).
 
 The documentation in this repository is MIT licensed. The forecast data is subject to the terms above.
