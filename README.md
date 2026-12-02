@@ -1,5 +1,7 @@
 # Energy Price Forecast EU – MCP server
 
+[![Energy Price Forecast EU MCP connector](https://glama.ai/mcp/connectors/eu.energypriceforecast/electricity-price-forecast/badges/score.svg)](https://glama.ai/mcp/connectors/eu.energypriceforecast/electricity-price-forecast)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI assistants
 (Claude, ChatGPT, Cursor, VS Code, Claude Code and any other MCP client) electricity price and
 grid CO2 forecasts for **37 European bidding zones**.
