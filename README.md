@@ -28,8 +28,10 @@ the documentation and the registry entry ([`server.json`](server.json)).
 **Claude (claude.ai and the desktop app):** Settings → Connectors → add a custom connector with the
 address above. No authentication.
 
-**ChatGPT:** turn on developer mode (Settings → Apps & Connectors → Advanced), then create a
-connector with the address above and no authentication.
+**ChatGPT:** open [chatgpt.com/plugins](https://chatgpt.com/plugins), select the plus button and
+**Add custom MCP server**. Enter a name, the address above under Connection and no authentication,
+confirm the warning and select **Create as a plugin**. In a new chat, type `@` and pick the plugin.
+Whether you can add your own servers depends on your ChatGPT account and workspace settings.
 
 **Claude Code:**
 
